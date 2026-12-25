@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="41.00mm" height="41.00mm" viewBox="0 0 41.00 41.00">
+  <title>ChaosCam Marker P2 (Red) - 25 mm</title>
+  <rect x="0" y="0" width="41.00" height="41.00" fill="#FFFFFF"/>
+  <!-- High-contrast isolation border for cut-out alignment -->
+  <circle cx="20.50" cy="20.50" r="15.00" fill="#FFFFFF" stroke="#222222" stroke-width="0.35" stroke-dasharray="1.5,1.2"/>
+  <!-- Primary HSV tracking disc -->
+  <circle cx="20.50" cy="20.50" r="12.50" fill="#FF1744" stroke="#B8002A" stroke-width="0.3"/>
+  <!-- Fine alignment crosshair at exact bearing center -->
+  <line x1="15.25" y1="20.50" x2="25.75" y2="20.50" stroke="#FFFFFF" stroke-width="0.45"/>
+  <line x1="20.50" y1="15.25" x2="20.50" y2="25.75" stroke="#FFFFFF" stroke-width="0.45"/>
+  <circle cx="20.50" cy="20.50" r="0.85" fill="#111111" stroke="#FFFFFF" stroke-width="0.3"/>
+  <text x="20.50" y="38.80" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="2.6" fill="#222222">P2 RED (25 mm) — Distal Bob</text>
+</svg>

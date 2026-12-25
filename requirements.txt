@@ -1,0 +1,23 @@
+# Core scientific & numerical stack
+numpy>=1.26
+scipy>=1.12
+sympy>=1.12
+
+# Computer vision & image processing
+opencv-python>=4.9
+scikit-image>=0.22
+
+# Desktop UI & real-time scientific visualization
+PySide6-Essentials>=6.6
+pyqtgraph>=0.13
+matplotlib>=3.8
+
+# Data, storage, and reporting
+pandas>=2.1
+reportlab>=4.0
+h5py>=3.10
+
+# Testing
+pytest>=8.0
+pytest-qt>=4.2
+hypothesis>=6.90

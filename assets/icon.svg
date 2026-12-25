@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="goldTrail" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8C555" stop-opacity="0.1"/>
+      <stop offset="65%" stop-color="#F8C555" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#F8C555" stop-opacity="1.0"/>
+    </linearGradient>
+    <linearGradient id="cyanTrail" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.1"/>
+      <stop offset="60%" stop-color="#00E5FF" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="1.0"/>
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect x="4" y="4" width="248" height="248" rx="44" fill="#05070B" stroke="#233042" stroke-width="4"/>
+  <!-- Subtle scientific grid -->
+  <g stroke="#121A26" stroke-width="1.5">
+    <line x1="64" y1="20" x2="64" y2="236"/>
+    <line x1="128" y1="20" x2="128" y2="236"/>
+    <line x1="192" y1="20" x2="192" y2="236"/>
+    <line x1="20" y1="64" x2="236" y2="64"/>
+    <line x1="20" y1="128" x2="236" y2="128"/>
+    <line x1="20" y1="192" x2="236" y2="192"/>
+  </g>
+  <!-- Gold open-loop forecast chaotic trail -->
+  <path d="M 62 178 C 44 128, 72 64, 134 52 C 188 42, 224 88, 206 144 C 194 182, 148 214, 118 192 C 92 172, 118 118, 174 114 C 198 112, 204 128, 196 150"
+        fill="none" stroke="url(#goldTrail)" stroke-width="5" stroke-linecap="round"/>
+  <!-- Cyan double pendulum trajectory trail -->
+  <path d="M 78 196 C 122 218, 184 198, 204 156 C 220 120, 192 78, 152 68 C 108 56, 62 92, 68 140 C 74 178, 130 176, 178 164"
+        fill="none" stroke="url(#cyanTrail)" stroke-width="5.5" stroke-linecap="round"/>
+  <!-- Pivot mount -->
+  <line x1="104" y1="92" x2="152" y2="92" stroke="#233042" stroke-width="6" stroke-linecap="round"/>
+  <!-- Pendulum arm 1 & arm 2 -->
+  <line x1="128" y1="92" x2="176" y2="126" stroke="#F0F6FC" stroke-width="5" stroke-linecap="round"/>
+  <line x1="176" y1="126" x2="178" y2="164" stroke="#00E5FF" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Ghost gold arm 2 (diverging forecast) -->
+  <line x1="176" y1="126" x2="196" y2="150" stroke="#F8C555" stroke-width="3" stroke-dasharray="5,5" stroke-linecap="round" opacity="0.85"/>
+  <!-- Pivot P0 -->
+  <circle cx="128" cy="92" r="9" fill="#0B1018" stroke="#F0F6FC" stroke-width="3.5"/>
+  <circle cx="128" cy="92" r="3" fill="#00E5FF"/>
+  <!-- Joint P1 -->
+  <circle cx="176" cy="126" r="10" fill="#0B1018" stroke="#00E5FF" stroke-width="3.5"/>
+  <circle cx="176" cy="126" r="4" fill="#F0F6FC"/>
+  <!-- Forecast tip -->
+  <circle cx="196" cy="150" r="6" fill="#F8C555" opacity="0.9"/>
+  <!-- Distal bob P2 -->
+  <circle cx="178" cy="164" r="17" fill="#00E5FF" opacity="0.18"/>
+  <circle cx="178" cy="164" r="11" fill="#00E5FF" stroke="#F0F6FC" stroke-width="2.5"/>
+</svg>

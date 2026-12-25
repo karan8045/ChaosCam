@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+
+# Testing / caches
+.pytest_cache/
+.hypothesis/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Generated experiment outputs & runtime data
+results/
+*.sqlite
+*.sqlite3
+*.db
+.chaoscam/
+*.log
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/

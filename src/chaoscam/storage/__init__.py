@@ -1,0 +1,50 @@
+"""Persistence layer for ChaosCam: SQLite registry, experiment bundles, JSON/HDF5/NPZ."""
+
+from chaoscam.storage.database import ExperimentDatabase
+from chaoscam.storage.experiment import ExperimentRecord, verify_bundle
+from chaoscam.storage.serializer import (
+    SCHEMA_VERSION,
+    compute_file_sha256,
+    compute_sha256_bytes,
+    load_archive,
+    load_calibration,
+    load_energy_report,
+    load_forecast,
+    load_json,
+    load_lyapunov_result,
+    load_observations,
+    load_trajectory,
+    save_archive,
+    save_calibration,
+    save_energy_report,
+    save_forecast,
+    save_json,
+    save_lyapunov_result,
+    save_observations,
+    save_trajectory,
+)
+
+__all__ = [
+    "ExperimentDatabase",
+    "ExperimentRecord",
+    "SCHEMA_VERSION",
+    "compute_file_sha256",
+    "compute_sha256_bytes",
+    "load_archive",
+    "load_calibration",
+    "load_energy_report",
+    "load_forecast",
+    "load_json",
+    "load_lyapunov_result",
+    "load_observations",
+    "load_trajectory",
+    "save_archive",
+    "save_calibration",
+    "save_energy_report",
+    "save_forecast",
+    "save_json",
+    "save_lyapunov_result",
+    "save_observations",
+    "save_trajectory",
+    "verify_bundle",
+]
